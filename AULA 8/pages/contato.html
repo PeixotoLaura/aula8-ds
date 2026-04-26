@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>IF Goiano - Campus Morrinhos</title>
+
+<style>
+body { 
+    font-family: Arial; 
+    background: green; 
+    color: black; 
+    margin:0; 
+}
+
+header, footer { 
+    background: darkgreen; 
+    color: white; 
+    text-align:center; 
+    padding:15px; 
+}
+
+nav { 
+    background:#006400; 
+    padding:10px; 
+    text-align:center; 
+}
+
+nav a { 
+    color:white; 
+    margin:10px; 
+    text-decoration:none; 
+    font-weight:bold; 
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main { 
+    padding:20px; 
+}
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>IF Goiano - Campus Morrinhos</h1>
+        <p>Educação pública, gratuita e de qualidade</p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="../pages/sobre.html">Sobre</a>
+        <a href="../pages/noticias.html">Notícias</a>
+        <a href="../pages/cursos.html">Cursos</a>
+        <a href="../pages/galeria.html">Galeria</a>
+        <a href="../pages/contato.html">Contato</a>  
+    </nav>
+
+    <main style="text-align: center;">
+        <h2>Fale Conosco</h2>
+        <p>Email: contato@ifgoiano.edu.br</p>
+        <p>Telefone: (64) 0000-0000</p>
+        <img src="../asset/images/Logo_01.jfif" alt="Foto do Campus Morrinhos" style="width:100%; max-width:600px; display:block; margin:20px auto;">
+    </main>
+
+    <footer>
+        <p>&copy; 2026 IF Goiano - Campus Morrinhos</p>
+    </footer>
+
+<script>
+const mes = new Date().getMonth() + 1;
+const body = document.body;
+
+if (mes === 7) {
+    body.style.backgroundColor = "blue";
+    body.style.color = "white";
+    body.style.fontFamily = "Times New Roman";
+}
+if (mes === 10) {
+    body.style.backgroundColor = "pink";
+    body.style.color = "white";
+}
+if (mes === 11) {
+    body.style.backgroundColor = "blue";
+    body.style.color = "yellow";
+    body.style.fontFamily = "Verdana";
+}
+if (mes === 12) {
+    body.style.backgroundColor = "red";
+    body.style.color = "white";
+    body.style.fontFamily = "Courier New";
+}
+</script>
+
+</body>
+</html>

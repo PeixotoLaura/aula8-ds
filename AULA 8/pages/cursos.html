@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>IF Goiano - Campus Morrinhos</title>
+
+<style>
+body { 
+    font-family: Arial; 
+    background: green; 
+    color: black; 
+    margin:0; 
+}
+
+header, footer { 
+    background: darkgreen; 
+    color: white; 
+    text-align:center; 
+    padding:15px; 
+}
+
+nav { 
+    background:#006400; 
+    padding:10px; 
+    text-align:center; 
+}
+
+nav a { 
+    color:white; 
+    margin:10px; 
+    text-decoration:none; 
+    font-weight:bold; 
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main { 
+    padding:20px; 
+}
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>IF Goiano - Campus Morrinhos</h1>
+        <p>Educação pública, gratuita e de qualidade</p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="../pages/sobre.html">Sobre</a>
+        <a href="../pages/noticias.html">Notícias</a>
+        <a href="../pages/cursos.html">Cursos</a>
+        <a href="../pages/galeria.html">Galeria</a>
+        <a href="../pages/contato.html">Contato</a>  
+    </nav>
+
+    <main>
+        <h2>Nossos Cursos</h2>
+            <h3>Formação Técnica</h3>
+            <ul>
+                <li>Alimentos EaD - Concomitante/Subsequente ao Ensino Médio</li>
+                <li>Agropecuária</li>
+                <li>Alimentos</li>
+                <li>Informática</li>
+            </ul>
+
+            <h3>Formação Superior</h3>
+            <ul>
+                <li>Bacharelado em Agronomia</li>
+                <li>Bacharelado em Ciência da Computação</li>
+                <li>Bacharelado em Zootecnia</li>
+                <li>Licenciatura em Pedagogia</li>
+                <li>Licenciatura em Química</li>
+                <li>Tecnologia em Alimentos</li>
+                <li>Tecnologia em Sistemas para Internet</li>
+            </ul>
+
+            <h3>Pós-Graduação</h3>
+            <ul>
+                <li>Doutorado Profissional em Olericultura</li>
+                <li>Especialização em Pecuária Sustentável</li>
+                <li>Especialização em Educação Especial e Inclusiva</li>
+                <li>Especialização em Ensino de Ciências e Matemática</li>
+                <li>Mestrado Profissional em Olericultura</li>
+            </ul>
+
+            <h2>Formas de Ingresso</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Soluta atque impedit voluptatem consectetur illum, 
+            quis tenetur odit consequatur esse facilis praesentium, quia vel magni molestiae necessitatibus placeat numquam rerum ad. 
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio expedita laboriosam est? Earum maxime quisquam maiores neque optio 
+            molestiae labore repudiandae? Architecto, cumque quaerat? Pariatur, magnam. Nisi praesentium eveniet distinctio!</p>
+
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Soluta atque impedit voluptatem consectetur illum, 
+            quis tenetur odit consequatur esse facilis praesentium, quia vel magni molestiae necessitatibus placeat numquam rerum ad. 
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio expedita laboriosam est? Earum maxime quisquam maiores neque optio 
+            molestiae labore repudiandae? Architecto, cumque quaerat? Pariatur, magnam. Nisi praesentium eveniet distinctio!</p>
+       
+    </main>
+
+    <footer>
+        <p>&copy; 2026 IF Goiano - Campus Morrinhos</p>
+    </footer>
+
+<script>
+const mes = new Date().getMonth() + 1;
+const body = document.body;
+
+if (mes === 7) {
+    body.style.backgroundColor = "blue";
+    body.style.color = "white";
+    body.style.fontFamily = "Times New Roman";
+}
+if (mes === 10) {
+    body.style.backgroundColor = "pink";
+    body.style.color = "white";
+}
+if (mes === 11) {
+    body.style.backgroundColor = "blue";
+    body.style.color = "yellow";
+    body.style.fontFamily = "Verdana";
+}
+if (mes === 12) {
+    body.style.backgroundColor = "red";
+    body.style.color = "white";
+    body.style.fontFamily = "Courier New";
+}
+</script>
+
+</body>
+</html>

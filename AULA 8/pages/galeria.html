@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>IF Goiano - Campus Morrinhos</title>
+
+<style>
+body { 
+    font-family: Arial; 
+    background: green; 
+    color: black; 
+    margin:0;
+    
+}
+
+header, footer { 
+    background: darkgreen; 
+    color: white; 
+    text-align:center; 
+    padding:15px; 
+
+}
+
+nav { 
+    background:#006400; 
+    padding:10px; 
+    text-align:center; 
+}
+nav a { 
+    color:white; 
+    margin:10px; 
+    text-decoration:none; 
+    font-weight:bold; 
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main { 
+    padding:20px; 
+    }
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>IF Goiano - Campus Morrinhos</h1>
+        <p>Educação pública, gratuita e de qualidade</p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="../pages/sobre.html">Sobre</a>
+        <a href="../pages/noticias.html">Notícias</a>
+        <a href="../pages/cursos.html">Cursos</a>
+        <a href="../pages/galeria.html">Galeria</a>
+        <a href="../pages/contato.html">Contato</a>  
+    </nav>
+
+    <main>
+        <h2>Fotos do Campus</h2>
+    </main>
+
+    <div style="text-align:center; margin-top:20px;">
+        <img src="../asset/images/Fachada_02.jpg" alt="" style="width:450px; margin:10px;">
+        <img src="../asset/images/Interna_01.jfif" alt="" style="width:300px; margin:10px;">
+        <img src="../asset/images/Aereo_01.jpeg" alt="" style="width:400px; margin:10px;">
+        <img src="../asset/images/Biblioteca_01.jpg" alt="" style="width:380px; margin:10px;">      
+    </div>
+
+    <div style="text-align:center; margin-top:20px;">
+        <img src="../asset/images/Aereo_02.jpg" alt="" style="width:400px; margin:10px;">
+        <img src="../asset/images/Fachada_01.png" alt="" style="width:450px; margin:10px;">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 IF Goiano - Campus Morrinhos</p>
+    </footer>
+
+<script>
+const mes = new Date().getMonth() + 1;
+const body = document.body;
+
+if (mes === 7) {
+    body.style.backgroundColor = "blue";
+    body.style.color = "white";
+    body.style.fontFamily = "Times New Roman";
+}
+if (mes === 10) {
+    body.style.backgroundColor = "pink";
+    body.style.color = "white";
+}
+if (mes === 11) {
+    body.style.backgroundColor = "blue";
+    body.style.color = "yellow";
+    body.style.fontFamily = "Verdana";
+}
+if (mes === 12) {
+    body.style.backgroundColor = "red";
+    body.style.color = "white";
+    body.style.fontFamily = "Courier New";
+}
+</script>
+
+</body>
+</html>

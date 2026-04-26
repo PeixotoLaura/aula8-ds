@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>IF Goiano - Campus Morrinhos</title>
+
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: green;
+            color: black;
+            margin: 0;
+        }
+
+        header {
+            background-color: darkgreen;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #006400;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        footer {
+            background-color: darkgreen;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>IF Goiano - Campus Morrinhos</h1>
+    <p>Educação pública, gratuita e de qualidade</p>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+    <a href="pages/sobre.html">Sobre</a>
+    <a href="pages/noticias.html">Notícias</a>
+    <a href="pages/cursos.html">Cursos</a>
+    <a href="pages/galeria.html">Galeria</a>
+    <a href="pages/contato.html">Contato</a>   
+</nav>
+
+<main>
+    <h2>Bem-vindo!</h2>
+    <p>
+        Este é o site oficial do IF Goiano - Campus Morrinhos.
+        Aqui você encontra informações sobre cursos, eventos,
+        notícias e muito mais.
+    </p>
+
+    <h3>Destaques</h3>
+    <ul>
+        <li>Processo seletivo aberto</li>
+        <li>Eventos acadêmicos</li>
+        <li>Projetos de pesquisa e extensão</li>
+    </ul>
+
+    <h2>Eventos Acadêmicos</h2>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Soluta atque impedit voluptatem consectetur illum, 
+        quis tenetur odit consequatur esse facilis praesentium, quia vel magni molestiae necessitatibus placeat numquam rerum ad. 
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio expedita laboriosam est? Earum maxime quisquam maiores neque optio 
+        molestiae labore repudiandae? Architecto, cumque quaerat? Pariatur, magnam. Nisi praesentium eveniet distinctio!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam.</p>
+
+    <h2>Processo Seletivo</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam. 
+        Voluptas, voluptate! Doloribus, quisquam. Voluptas, voluptate! Doloribus, quisquam.</p>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 IF Goiano - Campus Morrinhos</p>
+</footer>
+
+<script>
+    const mes = new Date().getMonth() + 1;
+    const body = document.body;
+
+    if (mes === 7) {
+        body.style.backgroundColor = "blue";
+        body.style.color = "white";
+        body.style.fontFamily = "Times New Roman";
+    }
+
+    if (mes === 10) {
+        body.style.backgroundColor = "pink";
+        body.style.color = "white";
+        body.style.fontFamily = "Arial";
+    }
+
+    if (mes === 11) {
+        body.style.backgroundColor = "blue";
+        body.style.color = "yellow";
+        body.style.fontFamily = "Verdana";
+    }
+
+    if (mes === 12) {
+        body.style.backgroundColor = "red";
+        body.style.color = "white";
+        body.style.fontFamily = "Courier New";
+    }
+</script>
+
+</body>
+</html>
